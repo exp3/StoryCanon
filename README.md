@@ -20,6 +20,8 @@ CDK のブートストラップも消してあるため、AWS へ戻すには `c
 
 ## ローカル開発
 
+Node.js 22.24.0、24.24.0、26.15.0 以降の各 LTS 系列を使用できます。デプロイ CI は Node.js 22.24.0 を使用します。
+
 ```powershell
 npm install
 Copy-Item .env.example apps/web/.env
